@@ -151,7 +151,7 @@ def main():
     ap.add_argument("--tracks", required=True)
     ap.add_argument("--version", default="v1.0-mini")
     ap.add_argument("--scenes", nargs="*", help="scene names; default = every scene in --tracks")
-    ap.add_argument("--split", choices=["mini_train", "mini_val", "mini_all"],
+    ap.add_argument("--split", choices=["mini_train", "mini_val", "mini_all", "val"],
                     help="use official mini split(s) instead of --scenes")
     ap.add_argument("--dmax", type=float, default=2.0, help="HOTA similarity range (m)")
     ap.add_argument("--thr", type=float, default=2.0, help="MOTA match threshold (m)")

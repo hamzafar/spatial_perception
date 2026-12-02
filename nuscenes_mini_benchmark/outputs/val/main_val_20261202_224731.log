@@ -1,0 +1,12 @@
+2026-12-02 22:47:31,887 | INFO | Starting AB3DMOT full val run
+2026-12-02 22:47:31,887 | INFO | Dataset root: /mnt/e/autonomous_vision/learned-perception/full_nuscenes_bevfusion_inference/nuscenes_metadata
+2026-12-02 22:47:31,888 | INFO | Prediction directory: /mnt/e/autonomous_vision/learned-perception/full_nuscenes_bevfusion_inference/inference-dataset/bevfusion_full_val_npz
+2026-12-02 22:51:58,966 | INFO | Loaded prediction samples: 6019
+2026-12-02 22:51:59,042 | INFO | Val scenes: 150, frames: 6019, frames without predictions: 0
+2026-12-02 22:57:20,496 | INFO | Tracking finished.
+2026-12-02 22:57:20,497 | INFO | Scenes processed: 150
+2026-12-02 22:57:20,497 | INFO | Total frames: 6019
+2026-12-02 22:57:20,497 | INFO | Sample tokens with track results: 6019
+2026-12-02 22:57:20,498 | INFO | Track JSON: /home/hamza/spatial_perception/nuscenes_mini_benchmark/outputs/val/ab3dmot_tracks_val_20261202_224731.json
+2026-12-02 22:57:20,498 | INFO | AB3DMOT log: /home/hamza/spatial_perception/nuscenes_mini_benchmark/outputs/val/ab3dmot_val_20261202_224731.log
+2026-12-02 22:57:20,501 | INFO | Main log: /home/hamza/spatial_perception/nuscenes_mini_benchmark/outputs/val/main_val_20261202_224731.log

@@ -1,7 +1,9 @@
-
 from pathlib import Path
+
 import numpy as np
 from nuscenes.nuscenes import NuScenes
+from tqdm import tqdm
+
 
 class NuScenesDataPreprocessor:
     REQUIRED_KEYS = {
@@ -26,7 +28,7 @@ class NuScenesDataPreprocessor:
 
         predictions = {}
 
-        for path in files:
+        for path in tqdm(files, desc="Loading NPZ", unit="file"):
             with np.load(path, allow_pickle=False) as data:
                 missing = self.REQUIRED_KEYS - set(data.files)
                 if missing:
@@ -81,10 +83,9 @@ class NuScenesDataPreprocessor:
         )
 
         return predictions
-    
 
     def load_nuscenes(self, dataroot, version="v1.0-mini"):
-        """Load the nuScenes-mini dataset."""
+        """Load the nuScenes dataset metadata."""
 
         nusc = NuScenes(
             version=version,
@@ -97,7 +98,6 @@ class NuScenesDataPreprocessor:
         print(f"Samples: {len(nusc.sample)}")
 
         return nusc
-
 
     def organize_scenes(self, nusc, predictions):
         """Organize all samples chronologically within each scene."""
@@ -136,5 +136,3 @@ class NuScenesDataPreprocessor:
         print(f"Frames missing predictions: {missing}")
 
         return scenes
-
-
