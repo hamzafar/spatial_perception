@@ -475,7 +475,7 @@ class PerceptionStack(Node):
 
 
         # self.dashboard.push(dashboard_data)
-        print(f"Latency: {latency_ms}: ms")
+        # print(f"Latency: {latency_ms}: ms")
         
         # if self.optim_counter > 111:
         #     input('one iteration completed')
