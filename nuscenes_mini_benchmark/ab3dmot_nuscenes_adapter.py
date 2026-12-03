@@ -32,13 +32,13 @@ SUPPORTED_CLASSES = {
 # Detection score cutoffs applied BEFORE tracking. Starting values: tune them
 # by checking per-frame counts and unique IDs per class in the printed summary.
 DEFAULT_SCORE_THRESHOLDS = {
-    0: 0.30,  # car
-    1: 0.30,  # truck
+    0: 0.25,  # car
+    1: 0.15,  # truck
     3: 0.30,  # bus
-    4: 0.30,  # trailer
-    6: 0.30,  # motorcycle
-    7: 0.30,  # bicycle
-    8: 0.50,  # pedestrian
+    4: 0.15,  # trailer
+    6: 0.15,  # motorcycle
+    7: 0.10,  # bicycle
+    8: 0.30,  # pedestrian
 }
 
 
